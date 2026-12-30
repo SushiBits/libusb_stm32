@@ -44,6 +44,15 @@
     #endif
     #endif
 
+#elif defined(FCM32F042x6)
+
+    #define USBD_FCM32F042
+
+    #if !defined(__ASSEMBLER__)
+    extern const struct usbd_driver usbd_otgfs;
+    #define usbd_hw usbd_otgfs
+    #endif
+
 #elif defined(STM32L432xx) || defined(STM32L433xx) || \
       defined(STM32L442xx) || defined(STM32L443xx) || \
       defined(STM32L452xx) || defined(STM32L462xx) || \
