@@ -23,6 +23,11 @@
 | stm32f745xe    | NUCO-V-F745VE + NUCLEO2USB |                                             |
 | stm32f401xe    | WeAct STM32F401CEU6        |                                             |
 | stm32h743vt    | Boring Tech STM32H743      | USB 5v connected to A9                      |
+| stm32f042x4    | MiniDAP                    | 16kB Flash!                                 |
+| stm32f042x6    | MiniDAP                    |                                             |
+| stm32f070x6    | MiniDAP                    |                                             |
+| fcm32f042x6    | MiniDAP                    |                                             |
 
-[NUCLEO2USB SHIELD](https://github.com/dmitrystu/Nucleo2USB)
-[NUCO-V](https://github.com/dmitrystu/nuco-v)
+* [NUCLEO2USB SHIELD](https://github.com/dmitrystu/Nucleo2USB)
+* [NUCO-V](https://github.com/dmitrystu/nuco-v)
+* [MiniDAP](https://github.com/SushiBits/MiniDAP)

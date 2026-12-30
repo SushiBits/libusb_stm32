@@ -11,7 +11,7 @@
 
 ### Requirements ###
 
-+ [CMSIS V4](https://github.com/ARM-software/CMSIS) or [CMSIS V5](https://github.com/ARM-software/CMSIS_5).
++ [CMSIS V4](https://github.com/ARM-software/CMSIS), [CMSIS V5](https://github.com/ARM-software/CMSIS_5) or [CMSIS V6](https://github.com/ARM-software/CMSIS_6).
 + [stm32.h](https://github.com/dmitrystu/stm32h) STM32 universal header
 
 All requirements can be downloaded into a directory specified in environment variable `CMSIS` using
@@ -113,6 +113,12 @@ All requirements can be downloaded into a directory specified in environment var
         <td>usbd_otgfs</td>
         <td>usbd_stm32h743_otgfs.c</td>
     </tr>
+    <tr>
+        <td>FCM32F042</td>
+        <td nowrap>Doublebuffered<sup>[2]</sup><br />8<sup>[1]</sup> endpoints<br /> BC1.2</td>
+        <td>usbd_otgfs</td>
+        <td>usbd_fcm32f042_otgfs.c</td>
+    </tr>
 </table>
 
 1. Single physical endpoint can be used to implement
@@ -125,7 +131,7 @@ All requirements can be downloaded into a directory specified in environment var
 3. Tested with STM32L052K8, STM32L100RC, STM32L476RG, STM32F072C8, STM32F103C8, STM32F103CB,
 STM32F303CC, STM32F303RE, STM32F429ZI, STM32F105RBT6, STM32F107VCT6, STM32L433CCT6, STM32F070CBT6,
 STM32G431RB, STM32F411CEUx, STM32F405RG, STM32F446RE, STM32F373CC, STM32L053R8, GD32F103C8T6,
-STM32F745VE, STM32F401CE, STM32H743.
+STM32F745VE, STM32F401CE, STM32H743, STM32F042F4P6, STM32F042F6P6, STM32F070F6P6, FCM32F042F6P6.
 See [hardware.md](hardware.md) for details.
 
 ### Don't copy-paste the startup code from the demo without considering RCC and USB clock requirements.
